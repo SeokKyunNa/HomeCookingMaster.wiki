@@ -54,7 +54,7 @@
 <details markdown="1">
 <summary>🧑🏻‍💻 Contribution</summary>
 
-- Common
+- Common (일단 이렇게만 쓰고 더 자세히 수정하겠습니다)
     - 디자인 구상
     - Whimsical을 이용해 와이어프레임 제작
     - Redux 상태관리 체계 구축
