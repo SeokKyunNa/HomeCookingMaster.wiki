@@ -1,5 +1,5 @@
 ## Poject
-![home](https://user-images.githubusercontent.com/87285070/147046761-c0597ce8-048b-4547-a53e-6bf22539e032.gif)
+![home_수정](https://user-images.githubusercontent.com/87285070/147047163-9d06053e-23a6-4374-979e-fddc7f558a8c.gif)
 
 
 ## LOGO
