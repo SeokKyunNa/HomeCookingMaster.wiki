@@ -50,7 +50,7 @@
 ## Jiho
 - **Role:** Team Member
 - **Position:** FE(Front-End)
-- **Stack:** 
+- **Stack:** TypeScript, React, Redux, Emotion
 <details markdown="1">
 <summary>🧑🏻‍💻 Contribution</summary>
 
