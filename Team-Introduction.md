@@ -17,11 +17,39 @@
 ## Heejae
 - **Role:** Team Member
 - **Position:** BE(Back-End)
-- **Stack:** 
+- **Stack:** Python, MySql, Flask, restx, Sqlalchemy, boto3, S3
 <details markdown="1">
 <summary>🧑🏻‍💻 Contribution</summary>
 
 ### Common
+- 페이지 별 API 문서 작성
+- 프론트엔드와의 협업 시 발생한 버그 수정
+- 와이어프레임 제작
+- 웹 페이지 디자인 총괄
+
+### DB
+- DB Schema 설계
+- DB Model 생성
+- Model을 dictionary 형태로 반환하는 함수 구현
+
+### Server
+- **Ranking**
+  > SqlAlchemy를 활용하여 현재의 랭킹을 1위~12위까지 반환 함수 구현
+
+- **Search**
+  > 사용자의 검색어와 일치하는 음식 및 레시피 반환 함수 구현
+
+- **Like**
+  > 사용자의 좋아요 클릭 여부에 따라 좋아요 수 변경(관련 함수 구현)
+
+- **Post**
+  > 사용자의 댓글 및 사진 저장 및 댓글 리스트 반환 함수 구현
+  > 사용자의 댓글 삭제 기능 구현
+
+- **Mypage**
+  > 해당 사용자의 전보, 스크랩 레시피, 작성한 댓글 리스트 반환 함수 구현
+
+  > boto3를 활용하여 S3에 사용자의 이전 프로필 사진 삭제 및 현재 프로필 업로드 함수 구현
 
 </details>
 
@@ -84,3 +112,4 @@
 ### Common
 
 </details>
+***
