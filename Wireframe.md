@@ -1,5 +1,5 @@
 > 🛠 사용한 툴 : Whimsical
-## Landing Page
+## Main Page
 ![main page](https://user-images.githubusercontent.com/87285070/147255545-1388ed7a-c343-4a16-92b2-86a6e179f71a.png)
 <br><br><br>
 
