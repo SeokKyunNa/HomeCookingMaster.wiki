@@ -80,14 +80,14 @@
 - 소개페이지 구현
 
 ### Client
-- Register / Login page
+- __Register / Login page__
   - 회원가입 약관인증 구현
   - 이메일, 비밀번호 유효성 검사
   - 이메일 및 닉네임 중복확인 get 요청
   - 회원가입 post 요청
   - 로그인 post 요청
   - 로그인시 local storage 및 session storage에 token 저장
-- Result page
+- __Result page__
   - 텍스트 검색으로 접속시, 랜덤 추천 검색어 구현
   - 검색시, 쿼리스트링으로 검색 결과페이지 이동
   - 검색결과 post 요청
@@ -95,14 +95,14 @@
   - 검색어가 여러 개의 결과를 반환할 경우 음식 리스트 뜨도록 구현
   - 이미지 검색시, 검색할 때 사용한 이미지와 검색결과, 일치율 보여주기
   - 이미지 검색시, 일치하는 결과가 없을 경우 유사 검색어 출력
-- My page
+- __My page__
   - Access token 유효성 검사(get 요청)
   - 개인정보 post 요청 및 출력
   - 스크랩 및 댓글 단 리스트 이미지 리스트로 출력
-- About page
+- __About page__
   - 팀 소개 페이지 구현
   - 팀원 소개 페이지 구현
-- Additional work
+- __Additional work__
   - 메인페이지 상단 캐로셀 구현
   - 메인페이지 레시피 랭킹 디자인 적용 작업
   - Footer 구현
