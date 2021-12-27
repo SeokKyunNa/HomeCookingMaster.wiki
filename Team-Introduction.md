@@ -61,6 +61,8 @@
 <summary>🧑🏻‍💻 Contribution</summary>
 
 ### AI
+- 딥러닝 환경 설정 (linux)
+  - GPU 사용을 위한 라이브러리 호환성 확인 및 설치 (CUDA, cuDNN)
 - 학습용 데이터 선정 및 전처리
   - AI hub 데이터 활용
   - Image crop & resize
