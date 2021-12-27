@@ -56,11 +56,27 @@
 ## Seokkyun
 - **Role:** Team Member
 - **Position:** BE(Back-End), AI
-- **Stack:** 
+- **Stack:** Docker, MySql, Flask, Flask-restx, Tensorflow, Keras, Numpy
 <details markdown="1">
 <summary>🧑🏻‍💻 Contribution</summary>
 
-### Common
+### AI
+- 학습용 데이터 선정 및 전처리
+  - AI hub 데이터 활용
+  - Image crop & resize
+- 인공지능 모델
+  - Image Classification 모델 선정
+  - 모델 학습 및 테스트
+
+### Back-end
+- DB Schema 설계
+- Docker 배포 환경 설정
+- 인공지능 모델 서빙
+  - Flask 서버에 모델 서빙
+  - 이미지 전처리, 추론을 하나의 class 파일로 작성
+  - 위의 class 파일을 활용하여 이미지를 추론하고 Back-end에 전달
+- 기타
+  - 사용자들이 업로드한 이미지를 삭제하는 스케쥴러 적용
 
 </details>
 
