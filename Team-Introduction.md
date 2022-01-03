@@ -14,11 +14,6 @@
 - 협업을 위한 git setup(git issue 작성 규칙 정리, issue template 작성)
 - Docker 도입을 위한 Docker 개발환경 세팅
 
-### DB
-- DB Schema 설계
-- DB Diagram 그리기
-- 레시피 데이터 DB에 심기
-
 ### AI
 - AI 서버 구현
 
@@ -26,6 +21,11 @@
 - 학습용 데이터 전처리 프로그램 구현 (이미지 용량 이슈로 인한 이미지 크롭 & 리사이징)
 - 레시피 데이터 선정 및 레시피 데이터 정리
 - 세부 레시피 정보 크롤링 프로그램 구현
+
+### DB
+- DB Schema 설계
+- DB Diagram 그리기
+- 레시피 데이터 DB에 seeding
 
 ### Server
 - 백엔드 개발환경 세팅 (디렉토리 구조 설계, DB migrate 세팅)
