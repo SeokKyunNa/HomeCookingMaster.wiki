@@ -6,11 +6,33 @@
 ## Hanbyul
 - **Role:** Team Leader
 - **Position:** BE(Back-End)
-- **Stack:** 
+- **Stack:** Python, MySql, Flask, restx, Sqlalchemy, Selenium
 <details markdown="1">
 <summary>🧑🏻‍💻 Contribution</summary>
 
 ### Common
+- 협업을 위한 git setup(git issue 작성 규칙 정리, issue template 작성)
+- Docker 도입을 위한 Docker 개발환경 세팅
+
+### DB
+- DB Schema 설계
+- DB Diagram 그리기
+- 레시피 데이터 DB에 심기
+
+### AI
+- AI 서버 구현
+
+### Data Preprocessing
+- 학습용 데이터 전처리 프로그램 구현 (이미지 용량 이슈로 인한 이미지 크롭 & 리사이징)
+- 레시피 데이터 선정 및 레시피 데이터 정리
+- 세부 레시피 정보 크롤링 프로그램 구현
+
+### Server
+- 백엔드 개발환경 세팅 (디렉토리 구조 설계, DB migrate 세팅)
+- 회원가입 API 구현
+- JWT를 이용한 로그인, 로그아웃 API 구현
+- 마이페이지 API 구현
+- 사진 검색 API 구현
 
 </details>
 
