@@ -16,7 +16,6 @@
 
 ## Sign In & My Page
 ![로그인](https://user-images.githubusercontent.com/87285070/147176997-39a76bfd-4d9f-47b7-b858-06c9f8c5103a.gif)
-adb4d680.gif)
 <br><br><br>
 
 ## Clipping Recipe & Post
