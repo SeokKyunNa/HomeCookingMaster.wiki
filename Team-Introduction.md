@@ -6,7 +6,7 @@
 ## Hanbyul
 - **Role:** Team Leader
 - **Position:** BE(Back-End)
-- **Stack:** Python, MySql, Flask, restx, Sqlalchemy, Selenium, Docker, pandas, jupyter,
+- **Stack:** Python, MySql, Flask, restx, NGINX, gunicorn, Sqlalchemy, Selenium, Docker, pandas, jupyter,
 <details markdown="1">
 <summary>🧑🏻‍💻 Contribution</summary>
 
