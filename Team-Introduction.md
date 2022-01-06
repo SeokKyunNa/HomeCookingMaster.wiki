@@ -24,7 +24,7 @@
 
 ### DB
 - DB Schema 설계
-- DB Diagram 그리기
+- ERD 작성
 - 레시피 데이터 DB에 seeding
 
 ### Server
