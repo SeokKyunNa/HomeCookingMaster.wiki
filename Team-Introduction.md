@@ -29,10 +29,13 @@
 
 ### Server
 - 백엔드 개발환경 세팅 (디렉토리 구조 설계, DB migrate 세팅)
-- 회원가입 API 구현
-- JWT를 이용한 로그인, 로그아웃 API 구현
-- 마이페이지 API 구현
-- 사진 검색 API 구현
+- API 구현
+   - 회원가입 API 구현
+   - JWT를 이용한 로그인, 로그아웃 API 구현
+   - 마이페이지 API 구현
+   - 사진 검색 API 구현
+- Swagger를 이용한 API 문서화
+
 
 </details>
 
