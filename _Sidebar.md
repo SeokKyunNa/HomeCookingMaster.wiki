@@ -17,7 +17,7 @@
    </li>
    <li>Tech
       <ul>
-       <li><a href="https://github.com/SeokKyunNa/HomeCookingMaster/wiki/DB-Schema"> Stack </a></li>
+       <li><a href="https://github.com/SeokKyunNa/HomeCookingMaster/wiki/Stack"> Stack </a></li>
       </ul>
    </li>
 </ul>
